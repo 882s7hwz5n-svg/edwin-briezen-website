@@ -219,7 +219,8 @@ footer .desc{ color: var(--ivory-dim); font-size:15px; line-height:1.7; margin-t
   .entry{ grid-template-columns: 1fr; gap:4px; }
   .plaques{ grid-template-columns:1fr; }
   .contact-grid{ grid-template-columns:1fr; }
-  .navlinks{ display:none; }
+  .navlinks{ gap:18px; font-size:12px; }
+  .navlinks .hide-sm{ display:none; }
 }
 
 @media (prefers-reduced-motion: reduce){
